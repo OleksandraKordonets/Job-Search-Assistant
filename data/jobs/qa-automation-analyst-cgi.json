@@ -1,0 +1,48 @@
+{
+  "source_file": "QA Automation Analyst.pdf",
+  "job_title": "QA Automation Analyst",
+  "company_name": "CGI",
+  "location": "Toronto, Ontario, Canada",
+  "remote_status": "hybrid",
+  "required_skills": [
+    "QA automation",
+    "SQL",
+    "ETL testing",
+    "Python",
+    "Java",
+    "Selenium"
+  ],
+  "preferred_skills": [
+    "Financial services",
+    "SQLite"
+  ],
+  "experience_years": null,
+  "seniority": null,
+  "education_requirements": null,
+  "salary_range": {
+    "min_salary": null,
+    "max_salary": null,
+    "currency": "CAD",
+    "period": null
+  },
+  "responsibilities": [
+    "Perform comprehensive QA testing to validate business-signed-off logic and data mappings",
+    "Design and execute test scenarios covering functional, integration, data, and edge-case conditions",
+    "Develop, maintain, and enhance automation frameworks using Java and/or Python",
+    "Create detailed test cases, test plans, and defect documentation",
+    "Design and execute automated test scripts",
+    "Write complex SQL queries for validation of data, mappings, and ETL outputs",
+    "Validate ETL workflows, transformation logic, and data consistency across systems",
+    "Create and maintain Selenium-based automation for UI workflows",
+    "Build or enhance automation frameworks in Java or Python"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "No usable Tavily results returned for company research."
+    ]
+  }
+}

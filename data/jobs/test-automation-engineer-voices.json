@@ -1,0 +1,73 @@
+{
+  "source_file": "Test Automation Engineer.pdf",
+  "job_title": "Test Automation Engineer",
+  "company_name": "Voices",
+  "location": "Ontario, Canada",
+  "remote_status": "Hybrid",
+  "required_skills": [
+    "Test automation",
+    "Manual testing",
+    "Regression testing",
+    "Web application testing",
+    "Mobile application testing",
+    "Selenium",
+    "Playwright",
+    "Cypress",
+    "JMeter",
+    "TestNG",
+    "Maven",
+    "Cucumber",
+    "CI/CD",
+    "GitHub Actions",
+    "Jenkins",
+    "GitLab CI",
+    "Functional testing",
+    "Integration testing",
+    "Security testing",
+    "Load testing",
+    "Performance testing",
+    "Usability testing",
+    "SQL",
+    "AI coding assistants",
+    "Cross-functional collaboration"
+  ],
+  "preferred_skills": [],
+  "experience_years": "2",
+  "seniority": null,
+  "education_requirements": null,
+  "salary_range": {
+    "min_salary": null,
+    "max_salary": null,
+    "currency": "CAD",
+    "period": null
+  },
+  "responsibilities": [
+    "Design, develop, and maintain a scalable Test Automation Framework and automated regression test suite.",
+    "Contribute to the evolution of the automation framework, participate in code reviews, and help uphold automation standards and best practices.",
+    "Create and maintain comprehensive test plans, strategies, and documentation based on technical and product requirements.",
+    "Perform automated and manual Functional, Integration, and Regression testing within release cycles.",
+    "Collaborate closely with Developers to identify, reproduce, and verify defect fixes.",
+    "Partner with Customer Support, Marketing, and other stakeholders during User Acceptance Testing.",
+    "Continuously improve automation coverage, execution efficiency, and CI/CD integration.",
+    "Leverage AI-assisted development tools to accelerate test automation, improve coverage, and validate generated outputs for accuracy and quality."
+  ],
+  "company_research": {
+    "industry": "Software/SaaS",
+    "company_size": null,
+    "recent_news": [
+      "Practice Test Automation with Selenium, Cypress, Playwright | Kailash Pathak posted on the topic | LinkedIn - https://www.linkedin.com/posts/kailashpathak_testautomation-cypress-playwright-activity-7358150154937360386-oEDw"
+    ],
+    "culture_signals": [
+      "Test Automation Engineer - Voices Careers - Jobvite - https://jobs.jobvite.com/voices/job/oSFPzfwF",
+      "Test Automation Tools: Selenium vs. Cypress vs. Playwright - https://www.softwaretestingmagazine.com/knowledge/selenium-vs-cypress-vs-playwright",
+      "Practice Test Automation with Selenium, Cypress, Playwright | Kailash Pathak posted on the topic | LinkedIn - https://www.linkedin.com/posts/kailashpathak_testautomation-cypress-playwright-activity-7358150154937360386-oEDw"
+    ],
+    "notes": [
+      "Test Automation Engineer - Voices Careers - Jobvite - https://jobs.jobvite.com/voices/job/oSFPzfwF",
+      "Test Automation Engineer in Toronto ON Canada, ON - Voices - https://ca.trabajo.org/job-2252-667409f06687dae213ac89a455423d7a",
+      "Test Automation Tools: Selenium vs. Cypress vs. Playwright - https://www.softwaretestingmagazine.com/knowledge/selenium-vs-cypress-vs-playwright",
+      "Hybrid Test Automation Engineer Ai Powered Qa Cicd Toronto Voices Jobs in Canada | Canada Jobs Expertini - https://ca.expertini.com/job/hybrid-test-automation-engineer-ai-powered-qa-cicd-toronto-voices-62076d2469d0a4dac212983b8c00da67/amp/",
+      "Practice Test Automation with Selenium, Cypress, Playwright | Kailash Pathak posted on the topic | LinkedIn - https://www.linkedin.com/posts/kailashpathak_testautomation-cypress-playwright-activity-7358150154937360386-oEDw"
+    ]
+  }
+}

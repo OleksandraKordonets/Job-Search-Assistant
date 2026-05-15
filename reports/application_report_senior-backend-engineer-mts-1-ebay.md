@@ -1,0 +1,139 @@
+## Fit Assessment
+- Fit score: 49/100
+- Recommendation: Stretch - still worth applying if the role excites you; position transferable strengths.
+- Matched required skills: Java, agile, CI/CD
+- Partial required skills (transferable evidence): REST APIs, messaging systems, E2E testing
+- Missing required skills: Kotlin, GraphQL, Spring, Spring Boot, RDBMS, NoSQL, Elasticsearch, TDD ...
+- Matched responsibilities/evidence: None noted
+- Partial responsibilities/evidence: Design, develop, and maintain clean, scalable, and testable code, Apply evidence-centered design to improve quality and delivery velocity, Break down projects into manageable tasks and ensure efficient execution, Provide technical guidance, conduct code reviews, and mentor engineers, Enhance E2E testing quality and accelerate feature delivery, Lead engineering support, releases, and on-call for a 24/7 platform, Own subsystems end-to-end from design to deployment and observability, Design for flexibility to support evolving requirements
+- Missing seniority/ownership signals: lead, mentor, ownership, stakeholder, strategy
+- Education assessment: Education level may be below stated requirement.
+- Preferred skills matched: None noted
+- Preferred skills partially matched: None noted
+- Top factors: Required skills coverage: 3/15 matched (+3 partial), Responsibilities alignment: 54% evidence match, Missing ownership/leadership signals in resume
+- Required skills coverage is 35% (3 matched, 3 partial). Responsibilities alignment is 54%. Education level may be below stated requirement.
+
+## Resume Adaptation
+- Tailor the headline/summary toward **Senior Backend Engineer - MTS 1** only if the resume can honestly support it. Based on the structured data, your strongest evidence is in **Java, REST microservices, CI/CD, SQL, Agile/Scrum, automated testing, and API testing**. If you keep the current summary, add one sentence that frames you as a **backend-focused automation/quality engineer** rather than a pure QA profile.
+- Add a **backend-focused skills cluster** near the top, using only skills already present in your resume:
+  - Java
+  - REST microservices
+  - SQL / PostgreSQL / MySQL / MongoDB
+  - CI/CD
+  - Docker
+  - AWS
+  - API testing
+  - Agile / Scrum
+- Rewrite your co-op bullet points to sound closer to backend engineering ownership:
+  - “Architected and maintained 50+ automated test scripts using Java and Selenium WebDriver” → keep, but add the business value if supported, such as validation of core system functionality.
+  - “Conducted API testing using Postman to validate JSON responses, status codes, and data integrity for backend microservices” → this is highly relevant; move it higher and emphasize backend validation.
+  - “Managed the full Software Testing Life Cycle…” → keep, but connect it to release readiness and execution discipline.
+- Strengthen the **Fragments Microservice** project description because it is the clearest match to backend work:
+  - Emphasize that it is a **versioned REST microservice**
+  - Keep the existing facts: horizontal scale, CI/CD, AWS CloudWatch
+  - Consider adding a bullet under the project for **deployment/monitoring ownership** only if that is already true from the project
+- Add a **technical projects** section before work experience if your resume currently buries it. For this posting, the microservice project and open-source contributions are more relevant than the legal assistant role.
+- For the open-source contribution bullet, highlight that you improved performance, linting accuracy, and test coverage. That aligns best with the posting’s focus on **testable code, code reviews, and quality**.
+- De-emphasize or remove lower-relevance skills that do not help this job target if space is limited, such as broad QA-only terminology that repeats the same idea.
+- Be careful with the role title and seniority. The posting asks for **6 years** and a **Senior** backend engineer. Your structured data shows education in progress and co-op experience plus projects, but not six years of backend experience. If applying, the resume should not overstate seniority. Focus on evidence of real backend-adjacent work rather than claiming senior-level scope you cannot document.
+- Missing from your resume structured data, and therefore should not be claimed unless you have evidence elsewhere:
+  - **Kotlin**
+  - **GraphQL**
+  - **Spring / Spring Boot**
+  - **messaging systems**
+  - **NoSQL** as a named skill is present through MongoDB, but the posting asks for it explicitly
+  - **Elasticsearch**
+  - **evidence-centered design**
+  - **E2E testing**
+  - **front-end development**
+  - **shift-left approach**
+- If you do have any of the missing skills outside the structured data, add them only where they are directly supported. Otherwise, do not force-fit the resume to the posting.
+
+## Cover Letter Guidance
+- Lead with a precise match to what you can prove: **Java, REST microservices, API testing, CI/CD, cloud monitoring, Agile collaboration, and automated test design**. Those are the strongest overlaps between your resume and the posting.
+- Emphasize that you have worked across the full delivery flow that this role values:
+  - building automated validation
+  - validating backend APIs
+  - working in Agile/Scrum
+  - supporting releases through CI/CD
+  - monitoring with AWS CloudWatch
+- Use the company and role language carefully. The posting stresses:
+  - clean, scalable, testable code
+  - technical guidance and code reviews
+  - end-to-end ownership
+  - observability
+  - cross-functional delivery
+  You can mirror these themes only where your resume supports them. For example, your microservice project and CI/CD work are the best proof points.
+- Address gaps directly but briefly:
+  - You do **not** have structured evidence of **Kotlin, GraphQL, Spring Boot, Elasticsearch, or messaging systems**.
+  - Rather than apologizing, say you bring a strong foundation in **Java, REST, SQL, CI/CD, and automated validation**, and are eager to deepen backend stack breadth.
+- Use a company-specific angle grounded in the provided research:
+  - eBay’s engineering postings in Toronto suggest a strong emphasis on backend systems and engineering culture.
+  - The role also references a **24/7 platform**, code reviews, mentoring, and architecture influence, which suggests operational responsibility and system reliability matter.
+  - You can connect your interest to building reliable systems and improving quality/velocity, based on your microservice and automated testing experience.
+- Because the market report shows that employers often value **automation, debugging, collaboration, CI/CD, and practical coding**, keep your letter concrete and example-driven.
+- A good cover letter structure:
+  1. Why this role
+  2. Your closest matching experience
+  3. One or two project examples
+  4. Acknowledge missing stack items without overexplaining
+  5. Why eBay / why now
+- Avoid claiming senior backend scope unless you can support it. Instead, frame yourself as someone who has already worked in technically rigorous environments and is now targeting backend engineering growth.
+- Best-effort company-specific angle from available research: eBay appears to publish multiple engineering roles in Toronto, which suggests an active engineering presence there. Use that to motivate interest in joining a product-focused engineering team, but do not add claims beyond that.
+
+## Interview Prep
+- Expect questions about how your background maps to backend engineering rather than QA:
+  - “How does your automation/testing experience translate to backend engineering?”
+  - “Tell us about a REST service you built.”
+  - “How do you ensure code or services are testable?”
+  - “How have you used CI/CD to improve delivery?”
+  - “How do you validate APIs and backend data integrity?”
+- Be ready for behavioral and technical questions tied to the posting’s responsibilities:
+  - breaking down work into manageable tasks
+  - code quality and test strategy
+  - collaboration with cross-functional teams
+  - handling releases or production support
+  - influencing decisions through technical reasoning
+- Likely technical areas to brush up on, based only on the posting and your current resume:
+  - **Java**
+  - **REST APIs**
+  - **SQL and relational database concepts**
+  - **MongoDB / NoSQL basics**, since NoSQL is explicit in the posting and MongoDB is in your resume
+  - **CI/CD**
+  - **Docker**
+  - **AWS CloudWatch**
+  - **API testing**
+  - **Agile/Scrum**
+- Skills explicitly required by the job but missing from your resume structured data that you should study before interviewing:
+  - **Kotlin**
+  - **GraphQL**
+  - **Spring**
+  - **Spring Boot**
+  - **messaging systems**
+  - **Elasticsearch**
+  - **evidence-centered design**
+  - **E2E testing**
+- Because the market report shows strong demand for automation and testing maturity, expect probing questions around:
+  - how you design tests
+  - how you choose what to automate
+  - how you reduce regressions
+  - how you work with developers to fix defects faster
+- Company research to do before interviewing:
+  - Review eBay’s engineering/career pages listed in the provided research
+  - Look for recent Toronto backend engineering postings to understand the language they use
+  - Read enough about eBay’s platform mindset to speak credibly about reliability, scale, and observability
+- Talking points to prepare from your own experience:
+  - **50+ automated test scripts** in Java and Selenium WebDriver
+  - API testing in Postman for JSON responses, status codes, and data integrity
+  - A versioned REST microservice with CI/CD and CloudWatch monitoring
+  - Open-source contributions improving performance, linting accuracy, and automated test coverage
+  - Cross-functional Agile/Scrum collaboration
+- If asked about the missing senior-backend stack, answer honestly:
+  - You have not listed direct experience with Spring Boot, GraphQL, Kotlin, or Elasticsearch in your structured data
+  - Pivot to your transferable evidence in Java, REST, automated validation, and shipping reliable systems
+- Prepare one concise story for each of these themes:
+  - a time you improved test quality
+  - a time you validated backend behavior
+  - a time you worked with others to ship a release
+  - a time you used CI/CD or monitoring to catch problems early
+- Since the role includes on-call and 24/7 platform responsibility, be ready to discuss reliability mindset, incident awareness, and how you approach production support, but only within the bounds of your actual experience.

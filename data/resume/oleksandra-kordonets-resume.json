@@ -1,0 +1,214 @@
+{
+  "source_file": "Oleksandra Kordonets - Resume.pdf",
+  "hard_skills": [
+    "Automated testing",
+    "Test planning",
+    "Regression testing",
+    "Smoke testing",
+    "Defect tracking",
+    "CI-supported test runs",
+    "LLM integration",
+    "Retrieval-Augmented Generation (RAG)",
+    "Prompt engineering",
+    "Machine learning",
+    "Java",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "C",
+    "C++",
+    "SQL",
+    "PL/SQL",
+    "Node.js",
+    "Express",
+    "Selenium",
+    "Cucumber",
+    "TestNG",
+    "Maven",
+    "Postman",
+    "Docker",
+    "AWS",
+    "Git",
+    "GitHub Actions",
+    "Jira",
+    "Linux",
+    "Windows",
+    "SQL querying",
+    "Relational database concepts",
+    "PostgreSQL",
+    "MongoDB",
+    "MySQL",
+    "Data validation",
+    "Data warehouse awareness",
+    "SDLC",
+    "Agile",
+    "Scrum",
+    "QA methodologies",
+    "Systematic troubleshooting",
+    "Analytical problem solving",
+    "API testing",
+    "JSON",
+    "JSON Schema",
+    "Function calling",
+    "CloudWatch",
+    "CI/CD",
+    "REST microservices",
+    "Accessibility standards",
+    "CLI tooling",
+    "RAII",
+    "File management",
+    "Git context extraction"
+  ],
+  "soft_skills": [
+    "Attention to detail",
+    "Process accuracy",
+    "Analytical skills",
+    "Communication",
+    "Cross-functional collaboration",
+    "Coordination",
+    "Workflow efficiency"
+  ],
+  "work_experience": [
+    {
+      "role": "QA Automation Engineer Co-op",
+      "company": "Ministry of Public and Business Service Delivery and Procurement",
+      "start_date": "Jan 2025",
+      "end_date": "Aug 2025",
+      "duration": null,
+      "responsibilities": [
+        "Architected and maintained 50+ automated test scripts using Java and Selenium WebDriver to validate core system functionalities.",
+        "Managed the full Software Testing Life Cycle, including creating test plans, execution reports, and tracking multiple releases.",
+        "Conducted API testing using Postman to validate JSON responses, status codes, and data integrity for backend microservices.",
+        "Partnered with cross-functional teams in an Agile/Scrum environment to ensure deliverables met accessibility standards."
+      ],
+      "achievements": [
+        "Architected and maintained 50+ automated test scripts."
+      ]
+    },
+    {
+      "role": "Legal Assistant",
+      "company": "Yallen Associates",
+      "start_date": "Apr 2024",
+      "end_date": "Dec 2025",
+      "duration": null,
+      "responsibilities": [
+        "Prepared structured reports and documentation, demonstrating strong attention to detail and process accuracy.",
+        "Assisted in client onboarding and data verification processes, applying analytical skills to maintain data integrity.",
+        "Communicated effectively with internal teams and clients, supporting coordination and workflow efficiency."
+      ],
+      "achievements": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "Computer Programming and Analysis",
+      "institution": "Seneca Polytechnic",
+      "dates": "Sep 2023 – Apr 2026",
+      "coursework": [
+        "Awards: President's Honour List Summer 2024",
+        "Awards: President's Honour List Fall 2025",
+        "GPA: 3.7"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Selenium WebDriver with Java -Basics to Advanced+Frameworks Certificate",
+      "issuer": "Udemy",
+      "date": "Dec 2025"
+    },
+    {
+      "name": "Junior Quality Assurance Engineer Certificate",
+      "issuer": "SkillUp",
+      "date": "May 2022 – Aug 2022"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI-Powered Context and Retrieval System",
+      "description": "Implemented RAG to provide LLMs with specialized external knowledge bases while reducing hallucinations. Utilized function calling to integrate LLMs with APIs and designed JSON-schema validation for structured data outputs.",
+      "technologies": [
+        "Python",
+        "RAG",
+        "LLMs",
+        "Function calling",
+        "JSON Schema",
+        "APIs"
+      ],
+      "outcomes": [
+        "Reduced hallucinations in LLM outputs.",
+        "Enabled structured data outputs through JSON-schema validation."
+      ]
+    },
+    {
+      "name": "Fragments Microservice",
+      "description": "Built a versioned REST microservice handling metadata and binary data storage, designed for horizontal scale. Automated deployment through CI/CD pipelines and utilized AWS CloudWatch for real-time application monitoring.",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "AWS",
+        "Docker",
+        "JavaScript",
+        "CI/CD",
+        "CloudWatch"
+      ],
+      "outcomes": [
+        "Designed for horizontal scale.",
+        "Automated deployment through CI/CD pipelines.",
+        "Enabled real-time application monitoring."
+      ]
+    },
+    {
+      "name": "Repository Context Packager",
+      "description": "Developed a CLI tool that packages complex repository structures into LLM-friendly Markdown reports. Implemented an efficient recursive scanner and RAII-based file management for safe processing of large repos. Extracted Git context and modularized output formatting to produce structured summaries and statistics usable by AI tools.",
+      "technologies": [
+        "C++",
+        "CLI tooling",
+        "Git",
+        "Markdown"
+      ],
+      "outcomes": [
+        "Produced LLM-friendly Markdown reports.",
+        "Generated structured summaries and statistics usable by AI tools."
+      ]
+    },
+    {
+      "name": "Open-Source Contributions",
+      "description": "Contributions to TypeScript Language Server and TypeScript ESLint, including performance improvements, linting accuracy enhancements, and automated test coverage.",
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "TypeScript Language Server",
+        "TypeScript ESLint"
+      ],
+      "outcomes": [
+        "Improved performance in large codebases.",
+        "Enhanced linting accuracy for generic types.",
+        "Added automated test coverage to prevent regressions."
+      ]
+    }
+  ],
+  "keywords": [
+    "QA Automation Engineer",
+    "Selenium WebDriver",
+    "Postman",
+    "API testing",
+    "RAG",
+    "LLM integration",
+    "Java",
+    "Python",
+    "Node.js",
+    "Docker",
+    "AWS",
+    "Agile",
+    "Scrum",
+    "Microservices",
+    "CI/CD",
+    "GitHub Actions",
+    "TypeScript",
+    "C++",
+    "Data integrity",
+    "Accessibility"
+  ],
+  "summary": "QA and automation-focused candidate with experience in automated testing, API testing, and full STLC execution, plus technical projects in LLM/RAG systems, microservices, and CLI tooling. Strong background in Java, Python, JavaScript/TypeScript, Selenium, Postman, AWS, Docker, and Agile/Scrum collaboration."
+}

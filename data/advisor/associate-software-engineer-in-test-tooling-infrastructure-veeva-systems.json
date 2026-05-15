@@ -1,0 +1,56 @@
+{
+  "source_file": "Associate Software Engineer in Test.pdf",
+  "job_title": "Associate Software Engineer in Test - Tooling & Infrastructure",
+  "company_name": "Veeva Systems",
+  "location": "Toronto, Canada",
+  "remote_status": "Work Anywhere (remote or in office); remote-first environment",
+  "required_skills": [
+    "Java",
+    "object-oriented programming",
+    "data structures",
+    "algorithms",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "software development",
+    "test automation",
+    "communication skills"
+  ],
+  "preferred_skills": [
+    "SaaS",
+    "remote work",
+    "TestNG",
+    "Cucumber",
+    "AWS",
+    "React",
+    "ELK Stack",
+    "Jenkins",
+    "Maven",
+    "Gradle",
+    "GitLab",
+    "Jira"
+  ],
+  "experience_years": "1+ years",
+  "seniority": "Associate",
+  "education_requirements": "Bachelor’s degree in Computer Science, Engineering, or a related technical field",
+  "salary_range": null,
+  "responsibilities": [
+    "Design and develop full-stack applications for targeted use cases that improve QA engineer productivity",
+    "Build dashboards and backend services that support results visibility and efficient failure triage",
+    "Collaborate on maintaining cloud-based test infrastructure ensuring 24/7 availability and scalability",
+    "Orchestrate and optimize CI/CD pipelines using Jenkins",
+    "Diagnose complex failures in the automation environment and implement fixes to improve stability",
+    "Participate in code reviews",
+    "Advocate for clean coding practices, including SOLID principles",
+    "Support the wider QA team in adopting the tools you build"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "No usable Tavily results returned for company research."
+    ]
+  }
+}

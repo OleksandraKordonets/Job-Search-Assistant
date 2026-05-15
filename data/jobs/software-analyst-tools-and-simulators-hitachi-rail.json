@@ -1,0 +1,74 @@
+{
+  "source_file": "Software Analyst.pdf",
+  "job_title": "Software Analyst - Tools and Simulators",
+  "company_name": "Hitachi Rail",
+  "location": "Toronto, Ontario, Canada",
+  "remote_status": "Hybrid",
+  "required_skills": [
+    "Software development lifecycle",
+    "Waterfall",
+    "Agile",
+    "Microsoft Office Suite",
+    "Source control tools",
+    "IDEs/code editors",
+    "C",
+    "C++",
+    "STL",
+    "Boost",
+    "Object-oriented programming",
+    "Multithreading",
+    "Socket programming",
+    "AUTOSAR",
+    "MISRA C++",
+    "Graph theory",
+    "Python",
+    "Debugging",
+    "Test procedures",
+    "Integration testing",
+    "Root cause analysis",
+    "Application logs analysis"
+  ],
+  "preferred_skills": [
+    "Structured engineering analyses",
+    "Control theory",
+    "PID",
+    "PD",
+    "Fuzzy Logic",
+    "Adaptive controllers",
+    "Windows",
+    "Linux"
+  ],
+  "experience_years": "1",
+  "seniority": "Entry-level",
+  "education_requirements": "Bachelor’s degree in Computer Sciences, Engineering, or a closely related field",
+  "salary_range": null,
+  "responsibilities": [
+    "Modify and extend existing designs",
+    "Debug software code",
+    "Write test procedures",
+    "Test software code",
+    "Produce detailed impact analyses of changes to multiple software components under supervision",
+    "Review code, test procedures, and test results",
+    "Execute integration tests on simulated or target hardware test benches",
+    "Identify root causes of software defects and implement corrections",
+    "Align with planning constraints for assignments to ensure timely execution",
+    "Propose improvements"
+  ],
+  "company_research": {
+    "industry": "Software/SaaS",
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [
+      "Early Careers | Hitachi Rail - https://www.hitachirail.com/careers/early-careers/",
+      "Careers | Hitachi Rail - https://www.hitachirail.com/careers/",
+      "North America Careers - https://www.hitachirail.com/careers/north-america-careers/"
+    ],
+    "notes": [
+      "Early Careers | Hitachi Rail - https://www.hitachirail.com/careers/early-careers/",
+      "Hitachi Rail invests C$100M+ in next gen urban rail signalling technology: Hitachi Global - https://www.hitachi.com/en-us/press/hitachi-rail-invests-c100m-plus-in-next-gen-urban-rail-signalling-technology/",
+      "Hitachi Rail Invests C$100m+ In Next Gen Urban Rail Signalling Technology | Financial Post - https://financialpost.com/globe-newswire/hitachi-rail-invests-c100m-in-next-gen-urban-rail-signalling-technology",
+      "Products & Solutions | Hitachi Rail - https://www.hitachirail.com/products-and-solutions/",
+      "Hitachi Rail hiring Software Analyst - Tools and Simulators in Toronto, Ontario, Canada | LinkedIn - https://ca.linkedin.com/jobs/view/software-analyst-tools-and-simulators-at-hitachi-rail-4392969109"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "source_file": "Quality Engineering Practice.pdf",
+  "job_title": "Quality Engineering Consultant",
+  "company_name": "FDM",
+  "location": "Canada",
+  "remote_status": "onsite",
+  "required_skills": [
+    "coding",
+    "software development",
+    "manual testing",
+    "test automation",
+    "Java",
+    "Python",
+    "JavaScript",
+    "Selenium",
+    "Cucumber",
+    "REST Assured",
+    "Cypress",
+    "debugging",
+    "scripting",
+    "API testing",
+    "CI/CD",
+    "test strategy",
+    "risk analysis",
+    "exploratory testing",
+    "communication",
+    "problem solving",
+    "analytical skills",
+    "interpersonal skills"
+  ],
+  "preferred_skills": [
+    "automation frameworks",
+    "shift-left testing",
+    "quality metrics",
+    "API and integration testing",
+    "DevOps tooling",
+    "systems thinking"
+  ],
+  "experience_years": null,
+  "seniority": "entry-level",
+  "education_requirements": "University degree level (bachelor's or higher); any degree welcomed",
+  "salary_range": null,
+  "responsibilities": [
+    "Work directly within software development teams",
+    "Contribute to test automation, quality strategy, and continuous delivery",
+    "Build automated test suites",
+    "Work across QA, UAT, staging, and production environments",
+    "Use programming concepts to debug issues, write scripts, validate APIs, and work with CI/CD pipelines",
+    "Design test strategies",
+    "Analyze risk",
+    "Collaborate with developers and product teams",
+    "Contribute to shift-left testing practices",
+    "Support releases",
+    "Monitor quality metrics across the full software lifecycle",
+    "Participate in hands-on client projects"
+  ],
+  "company_research": {
+    "industry": "Software/SaaS",
+    "company_size": null,
+    "recent_news": [
+      "FDM Group - LinkedIn - https://www.linkedin.com/company/fdm-group"
+    ],
+    "culture_signals": [
+      "Software Engineering Consulting Services | FDM Group Canada - https://www.fdmgroup.com/en-ca/businesses/practices/software-engineering/",
+      "FDM Group - LinkedIn - https://www.linkedin.com/company/fdm-group",
+      "FDM Group Company Profile | Management and Employees List - https://www.datanyze.com/companies/fdm-group/31247609"
+    ],
+    "notes": [
+      "Software Engineering Consulting Services | FDM Group US - https://www.fdmgroup.com/us/businesses/practices/software-engineering/",
+      "Software Engineering Consulting Services | FDM Group Canada - https://www.fdmgroup.com/en-ca/businesses/practices/software-engineering/",
+      "Rahulan Thevakanthan - QA Automation Engineer | CI/CD Integration Specialist | Building Robust Testing Frameworks - FDM Group - https://www.linkedin.com/in/rahulan-thevakanthan",
+      "Software Engineering Practice in Canada | FDM Group - https://careers.fdmgroup.com/vacancies/834/software-engineering-practice.html",
+      "IT Operations Practice in Canada - FDM Group - https://careers.fdmgroup.com/vacancies/832/it-operations-practice.html"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+## Fit Assessment
+- Fit score: 71/100
+- Recommendation: Good fit - you meet core requirements; apply and highlight your strengths.
+- Matched required skills: Regression testing, Smoke testing, JIRA, Attention to detail, Collaboration
+- Partial required skills (transferable evidence): Manual testing, Functional testing, Software development life cycle, Log collection, Communication skills, Analytical mindset
+- Missing required skills: iOS, Android, Bug reporting, Test case maintenance
+- Matched responsibilities/evidence: None noted
+- Partial responsibilities/evidence: Conduct device-to-app testing to ensure recorders, cameras, and sensors pair correctly and stream video accurately through cloud services, Document bugs, glitches, and inconsistencies in JIRA with reproduction steps and supporting media, Perform regression testing on new software builds, Support the release process by validating final builds and assisting with app store metadata or internal distribution tasks, Capture device logs and monitor cloud API responses during testing, Coordinate with the hardware team to test physical device triggers in conjunction with app notifications
+- Missing seniority/ownership signals: None noted
+- Education assessment: Education level may be below stated requirement.
+- Preferred skills matched: None noted
+- Preferred skills partially matched: Basic automation tools, Home automation
+- Top factors: Required skills coverage: 5/15 matched (+6 partial), Responsibilities alignment: 50% evidence match, Education: Education level may be below stated requirement.
+- Required skills coverage is 63% (5 matched, 6 partial). Responsibilities alignment is 50%. Education level may be below stated requirement.
+
+## Resume Adaptation
+- Reorder the top of the resume so the summary and skills emphasize the strongest posting matches first: **manual testing, regression testing, smoke testing, defect tracking/Jira, SDLC, and cross-functional collaboration**. These are explicitly required for the role.
+- Add or strengthen a **QA-focused summary** that reflects only what is in your resume data. For example: QA and automation-focused candidate with experience in automated testing, regression and smoke testing, test planning, defect tracking, API testing, and full STLC execution.
+- In your **QA Automation Engineer Co-op** experience, make these items more visible:
+  - **Managed the full Software Testing Life Cycle**
+  - **Created test plans and execution reports**
+  - **Tracked multiple releases**
+  - **Used Jira for defect tracking** if this is accurate from your experience, since Jira is listed in skills but not clearly tied to a bullet
+- Add specific wording to show **manual testing** if you performed it. Right now, the resume strongly shows automation, but the posting requires manual testing and predefined test plan execution. If supported by your experience, add a bullet such as executing manual test cases or test plans.
+- Add **functional testing** language if accurate. It is a required skill in the posting and is not explicitly listed in the resume structured data.
+- Add **test case maintenance** if you have done it. The posting specifically calls this out, and your current bullets mention test plans and execution reports but not maintenance of test libraries or test cases.
+- Add **log collection** only if you have actual experience doing it. It is a core responsibility in the posting, but it is not present in the resume data.
+- If you have any experience with **iOS or Android**, make it explicit. The posting is mobile-app focused, but the resume structured data does not mention mobile testing tools, iOS, or Android. If you do not have this experience, do not add it.
+- If you have done **release validation**, mention it clearly. The posting asks for validating final builds and supporting release processes.
+- Keep and foreground these existing strengths because they match the posting well:
+  - **Regression testing**
+  - **Smoke testing**
+  - **Jira**
+  - **SDLC**
+  - **Communication**
+  - **Attention to detail**
+  - **Cross-functional collaboration**
+  - **Analytical skills**
+- For education, your **Computer Programming and Analysis** program fits the posting’s technical education requirement. Keep it prominent.
+- Because the posting prefers **Mandarin, TestRail, basic automation tools, video surveillance, home automation, and IoT**, only mention these if they are truly present in your background. They are not in your resume data, so treat them as missing.
+- Based on the market report, junior QA roles still often value automation and coding. Keep your **Java/Selenium**, **API testing**, and **CI/CD** evidence visible, but do not let them crowd out the manual QA skills required by this specific posting.
+
+## Cover Letter Guidance
+- Open with a direct fit statement: you are applying for **Junior QA at Lorex Technology** and you bring experience in **regression testing, smoke testing, test planning, defect tracking, API testing, and Agile/Scrum collaboration**.
+- Emphasize the strongest posting alignment:
+  - Experience supporting the **full STLC**
+  - **Regression and smoke testing**
+  - **Jira-based defect tracking**
+  - **Cross-functional communication**
+  - **Attention to detail and analytical problem solving**
+- Highlight that this role is not just generic QA: it involves **mobile apps, device-to-app testing, cloud services, and hardware coordination**. From the provided company research, Lorex is tied to **home security cameras, mobile apps, and device ecosystems**, so a cover letter should acknowledge interest in testing software that connects apps, devices, and cloud services.
+- Use company-specific angles from the research:
+  - Lorex has **30+ years of trusted security** and a product ecosystem around **mobile apps and software downloads**
+  - The role likely sits near a **home security / device / app** experience, which makes reliability and release quality important
+- If you lack direct mobile/device QA experience, address the gap honestly:
+  - Say you are comfortable learning mobile and device testing workflows quickly
+  - Point to the transferable parts of your background: test planning, API validation, release tracking, and collaborating across teams
+  - Do not claim iOS/Android or hardware-device testing experience unless it exists in your background
+- Because the market report shows junior QA roles often expect more than pure manual testing, reinforce that you can work across both **manual execution** and **automation-adjacent technical tasks**. Keep this grounded in your actual experience with Selenium, Postman, and CI-supported runs.
+- Mention the parts of your resume that are unusually strong for a junior role:
+  - **50+ automated test scripts**
+  - **API testing with Postman**
+  - **CI/CD experience**
+  - **Open-source contributions**
+  - **AWS/CloudWatch exposure**
+- Avoid over-focusing on your AI/LLM projects unless you connect them carefully to QA discipline, structured validation, or technical problem-solving. They are differentiators, but they are not directly requested in this posting.
+- If you have no Mandarin, TestRail, or IoT/home-automation background, do not try to imply it. Instead, close by stating interest in learning Lorex’s product domain and contributing to stable releases and customer trust.
+
+## Interview Prep
+- Be ready for questions on **manual testing**, since the posting explicitly requires it:
+  - How do you approach a manual test plan?
+  - What is the difference between smoke, regression, and functional testing?
+  - How do you decide which test cases to run before a release?
+- Expect questions on **bug reporting in Jira**:
+  - What makes a bug report useful?
+  - What details do you include in reproduction steps?
+  - How do you document supporting evidence such as logs or screenshots?
+- Prepare to discuss **SDLC** and where QA fits:
+  - When should QA get involved?
+  - How do you work with developers during a sprint?
+  - What do you do when requirements are unclear?
+- Brush up on the specific responsibilities in the posting:
+  - **Mobile app testing on iOS/Android**
+  - **Device pairing and device-to-app validation**
+  - **Cloud services and API response checking**
+  - **Log collection**
+  - **Release validation**
+  - **Test library/test case updates**
+- Company research to do before the interview:
+  - Review Lorex’s **careers page**
+  - Review the company’s **about page** and the product ecosystem around **security cameras and mobile apps**
+  - Review Lorex’s **mobile apps and software downloads** page so you understand what software surfaces users interact with
+- Prepare to talk about the parts of your resume that map most directly to this job:
+  - **STLC ownership**
+  - **Regression and smoke testing**
+  - **Postman API testing**
+  - **Jira defect tracking**
+  - **Cross-functional Agile/Scrum work**
+  - **Attention to detail and communication**
+- Likely interview questions based on the posting:
+  - Tell us about a time you found a bug others missed.
+  - How do you handle conflicting priorities during a sprint?
+  - How do you test a feature when requirements are incomplete?
+  - What steps would you take to validate a mobile app build before release?
+  - How would you capture and use logs to troubleshoot an issue?
+- Skills to brush up on:
+  - **Regression testing**
+  - **Functional vs. smoke testing**
+  - **Writing clear bug reports**
+  - **Basic mobile QA concepts for iOS and Android**
+  - **Understanding of logs and API responses**
+  - **Release validation workflows**
+- Talking points you can use:
+  - You have experience with **structured QA processes** and not just ad hoc testing
+  - You are comfortable working in **Agile/Scrum** teams
+  - You have already worked with **Java, Selenium, Postman, Jira, CI/CD, and STLC**
+  - You are detail-oriented and collaborate well across teams
+- Based on the market report, junior QA candidates are often expected to combine testing with technical thinking. Be ready to explain your debugging approach and how you validate results carefully.
+- If asked about preferred skills you do not have, answer directly and briefly:
+  - **Mandarin**: not currently listed in your resume data
+  - **TestRail**: not currently listed
+  - **Basic automation tools**: you do have automation experience through Selenium, which is worth mentioning
+  - **Video surveillance / home automation / IoT**: not listed in your resume data, so say you are interested in learning the domain rather than claiming experience

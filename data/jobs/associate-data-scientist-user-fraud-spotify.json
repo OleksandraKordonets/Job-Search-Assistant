@@ -1,0 +1,51 @@
+{
+  "source_file": "Associate Data Scientist.pdf",
+  "job_title": "Associate Data Scientist - User Fraud",
+  "company_name": "Spotify",
+  "location": "Toronto",
+  "remote_status": "Hybrid",
+  "required_skills": [
+    "SQL",
+    "Python",
+    "Quantitative analysis",
+    "Data mining",
+    "Data presentation",
+    "Data manipulation",
+    "Data design",
+    "Anomaly detection",
+    "Data pipelines",
+    "Analytical skills",
+    "Problem-solving"
+  ],
+  "preferred_skills": [],
+  "experience_years": "1",
+  "seniority": "Associate",
+  "education_requirements": "Bachelor's degree in Data Science, Computer Science, or another quantitative field",
+  "salary_range": {
+    "min_salary": null,
+    "max_salary": null,
+    "currency": "CAD",
+    "period": "year"
+  },
+  "responsibilities": [
+    "Investigate evolving fraud trends and consumption habits to enhance detection capabilities",
+    "Apply quantitative analysis, data mining, and data presentation to automate, optimize, and understand business problems and solutions",
+    "Build data and tooling to support operational and exploratory data analysis",
+    "Optimize for speed, accuracy, and quality",
+    "Work closely with cross-functional teams of data and backend engineers and product managers",
+    "Partner with stakeholders across music, podcasts, and audiobooks to uphold platform integrity",
+    "Detect and prevent abuse on the platform",
+    "Investigate anomalous trends",
+    "Discover new ways to leverage data for improved detection methods",
+    "Identify unwanted behavior on the platform"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "No usable Tavily results returned for company research."
+    ]
+  }
+}

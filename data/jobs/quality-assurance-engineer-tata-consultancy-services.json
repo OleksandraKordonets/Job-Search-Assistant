@@ -1,0 +1,59 @@
+{
+  "source_file": "Quality Assurance Engineer.pdf",
+  "job_title": "Quality Assurance Engineer",
+  "company_name": "Tata Consultancy Services",
+  "location": "Toronto, ON",
+  "remote_status": null,
+  "required_skills": [
+    "Test automation strategy",
+    "Selenium WebDriver",
+    "Java",
+    "Python",
+    "JavaScript",
+    "PHP",
+    "Ruby",
+    "C#",
+    "TestNG",
+    "JUnit",
+    "Cucumber",
+    "SDLC",
+    "Agile",
+    "Debugging",
+    "Analytical skills",
+    "Communication",
+    "Collaboration"
+  ],
+  "preferred_skills": [],
+  "experience_years": null,
+  "seniority": null,
+  "education_requirements": null,
+  "salary_range": {
+    "min_salary": null,
+    "max_salary": null,
+    "currency": "CAD",
+    "period": "year"
+  },
+  "responsibilities": [
+    "Identifying and selecting appropriate test cases for automation",
+    "Designing and documenting the automation strategy",
+    "Creating an automation test plan",
+    "Writing, maintaining, and debugging automated test scripts using Selenium WebDriver and relevant programming languages",
+    "Executing test scripts",
+    "Analyzing results and reporting test outcomes",
+    "Working closely with developers, QA engineers, and project managers to ensure high-quality software releases and address bug fixes",
+    "Keeping up-to-date with the latest trends and methodologies in testing and automation"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "Tata Consultancy Services hiring Automation Developer in Greater Toronto Area, Canada | LinkedIn - https://ca.linkedin.com/jobs/view/automation-developer-at-tata-consultancy-services-4390173878",
+      "TCS Automation Interview Q&A PDF for Selenium and TestNG | Jyotirekha Mishra posted on the topic | LinkedIn - https://www.linkedin.com/posts/jyotirekha-mishra-b465691a9_tcs-qa-interview-qa-activity-7428030257502437376-SEUV",
+      "Selenium testing, tata consultancy services jobs - Indeed - https://ca.indeed.com/q-selenium-testing,-tata-consultancy-services-jobs.html",
+      "QA Automation Engineer — Selenium & Frameworks Expert - Toronto, ON | Jobrapido.com - https://ca.jobrapido.com/jobpreview/8291061293331251200",
+      "Tata Consultancy Services hiring Quality Assurance Engineer in Toronto, Ontario, Canada | LinkedIn - https://ca.linkedin.com/jobs/view/quality-assurance-engineer-at-tata-consultancy-services-4392883990"
+    ]
+  }
+}

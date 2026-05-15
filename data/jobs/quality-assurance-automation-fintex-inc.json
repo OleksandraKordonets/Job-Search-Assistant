@@ -1,0 +1,59 @@
+{
+  "source_file": "Quality Assurance Automation.pdf",
+  "job_title": "Quality Assurance Automation",
+  "company_name": "Fintex Inc.",
+  "location": "Ontario, Canada",
+  "remote_status": null,
+  "required_skills": [
+    "Manual testing",
+    "Automated testing",
+    "Mobile testing",
+    "Mobile automation",
+    "API automation",
+    "Jira",
+    "Xray",
+    "Postman",
+    "Karate",
+    "Perfecto Cloud",
+    "BrowserStack App Live",
+    "BrowserStack App Automate",
+    "Agile",
+    "DevOps",
+    "Defect tracking",
+    "Test management",
+    "Test case creation",
+    "Test data creation",
+    "Regression testing"
+  ],
+  "preferred_skills": [
+    "Digital Wealth platform testing",
+    "Financial services platform testing",
+    "Cloud device farms",
+    "Real-device testing"
+  ],
+  "experience_years": null,
+  "seniority": null,
+  "education_requirements": null,
+  "salary_range": null,
+  "responsibilities": [
+    "Execute manual and automated tests for Digital Wealth applications, mobile apps, APIs, and integration layers.",
+    "Perform mobile testing across Android and iOS platforms, validating functionality, usability, and compatibility across multiple devices and OS versions.",
+    "Develop and maintain automation scripts for API, regression, and mobile automation testing under guidance from senior QEs.",
+    "Create detailed test cases, test data, and execution reports documenting expected vs actual outcomes.",
+    "Log, track, and support defect resolution using Jira, Xray, or similar tools.",
+    "Validate financial workflows such as onboarding, authentication, portfolio views, investment transactions, and account operations.",
+    "Execute mobile tests using Perfecto Cloud, BrowserStack App Live/App Automate, and real-device environments.",
+    "Collaborate with developers, product owners, and QA leads to clarify acceptance criteria and troubleshoot defects."
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "Quality Assurance Automation in Toronto, ON - fintex - https://ca.trabajo.org/job-649-32d0efc9023e2b0bf623777baeab8eff",
+      "QA Automation Engineer - Digital Wealth at Fintex in Toronto, On - https://ca.jobrapido.com/jobpreview/2825686134674161664",
+      "Quality Assurance Automation in , Ontario - fintex - https://ca.trabajo.org/job-4112-2cf43d813d983a8e7ee231216c1727f1"
+    ]
+  }
+}

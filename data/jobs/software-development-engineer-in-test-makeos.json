@@ -1,0 +1,48 @@
+{
+  "source_file": "Software Development Engineer in Test.pdf",
+  "job_title": "Software Development Engineer in Test",
+  "company_name": "MakeOS",
+  "location": "Toronto, ON",
+  "remote_status": "Remote-first with occasional in-person meetings",
+  "required_skills": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Playwright",
+    "Cypress",
+    "Jest",
+    "End-to-end testing",
+    "Integration testing",
+    "CI/CD",
+    "Bug triage",
+    "Root cause analysis"
+  ],
+  "preferred_skills": [
+    "Experience working in or adjacent to production"
+  ],
+  "experience_years": "1–3+",
+  "seniority": null,
+  "education_requirements": null,
+  "salary_range": null,
+  "responsibilities": [
+    "Automate end-to-end (E2E) and integration testing",
+    "Automate test executions in CI/CD pipelines",
+    "Perform bug triage and root cause analysis",
+    "Make bug fixes in the main codebase"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [
+      "Sr. Software Development Engineer in Test (Python) - Canada-CHQ-Ontario-Toronto | Align Technology Careers - https://jobs.aligntech.com/postings/8e602114-81fc-4b56-98f0-4ef956c7d58c"
+    ],
+    "notes": [
+      "Software Development Engineer in Test at MakeOS | How to Apply and Get Hired at MakeOS | Jobs near Toronto | PitchMeAI - https://pitchmeai.com/jobs/makeos/software-development-engineer-in-test-h36dw1st6b",
+      "Software Development Engineer in Test at MakeOS - PitchMeAI - https://pitchmeai.com/jobs/makeos/software-development-engineer-in-test-h36dw1st6b",
+      "MakeOS hiring Software Development Engineer in Test in Greater Toronto and Hamilton Area, Ontario, Canada | LinkedIn - https://ca.linkedin.com/jobs/view/software-development-engineer-in-test-at-makeos-4398029306",
+      "Best Software Testing Jobs in Toronto 2026 - https://builtintoronto.com/jobs/dev-engineering/search/software-test",
+      "Sr. Software Development Engineer in Test (Python) - Canada-CHQ-Ontario-Toronto | Align Technology Careers - https://jobs.aligntech.com/postings/8e602114-81fc-4b56-98f0-4ef956c7d58c"
+    ]
+  }
+}

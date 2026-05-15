@@ -1,0 +1,75 @@
+{
+  "source_file": "Quality Engineering Practice.pdf",
+  "job_title": "Quality Engineering Consultant",
+  "company_name": "FDM",
+  "location": "Canada",
+  "remote_status": "on-site",
+  "required_skills": [
+    "Coding",
+    "Software development",
+    "Manual testing",
+    "Test automation",
+    "Quality strategy",
+    "Continuous delivery",
+    "Java",
+    "Python",
+    "JavaScript",
+    "Selenium",
+    "Cucumber",
+    "REST Assured",
+    "Cypress",
+    "Debugging",
+    "Scripting",
+    "API testing",
+    "CI/CD",
+    "Test strategy",
+    "Risk analysis",
+    "Shift-left testing",
+    "Exploratory testing",
+    "Systems thinking",
+    "Problem-solving",
+    "Analytical skills",
+    "Interpersonal skills",
+    "Communication skills"
+  ],
+  "preferred_skills": [
+    "Automation frameworks",
+    "API and integration testing",
+    "DevOps tooling"
+  ],
+  "experience_years": null,
+  "seniority": "entry-level",
+  "education_requirements": "University degree (bachelor or higher)",
+  "salary_range": {
+    "min_salary": null,
+    "max_salary": null,
+    "currency": null,
+    "period": null
+  },
+  "responsibilities": [
+    "Work directly within software development teams",
+    "Contribute to test automation",
+    "Contribute to quality strategy",
+    "Contribute to continuous delivery",
+    "Build automated test suites",
+    "Work across QA, UAT, staging, and production environments",
+    "Write scripts",
+    "Validate APIs",
+    "Work with CI/CD pipelines",
+    "Design test strategies",
+    "Analyze risk",
+    "Collaborate closely with developers and product teams",
+    "Contribute to shift-left testing practices",
+    "Support releases",
+    "Monitor quality metrics across the full software lifecycle"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "No usable Tavily results returned for company research."
+    ]
+  }
+}

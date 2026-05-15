@@ -1,0 +1,56 @@
+{
+  "source_file": "Junior QA.pdf",
+  "job_title": "Junior QA",
+  "company_name": "Lorex Technology",
+  "location": null,
+  "remote_status": null,
+  "required_skills": [
+    "Manual testing",
+    "Regression testing",
+    "Functional testing",
+    "Smoke testing",
+    "Bug reporting",
+    "JIRA",
+    "iOS",
+    "Android",
+    "SDLC",
+    "Communication skills",
+    "Analytical thinking",
+    "IoT",
+    "Cloud services",
+    "Hardware testing",
+    "Test case maintenance",
+    "Log collection"
+  ],
+  "preferred_skills": [
+    "Mandarin",
+    "TestRail",
+    "Basic automation tools",
+    "Video surveillance",
+    "Home automation"
+  ],
+  "experience_years": "{'min': 0, 'max': 2}",
+  "seniority": "Junior",
+  "education_requirements": "College diploma; Bachelor's degree in Computer Science; Bachelor's degree in IT; Bachelor's degree in Computer Engineering; Bachelor's degree in a related technical field",
+  "salary_range": null,
+  "responsibilities": [
+    "Execute predefined test plans for mobile apps (iOS/Android), web portals, and desktop software",
+    "Conduct device-to-app testing to ensure recorders, cameras, and sensors pair correctly and stream video accurately through cloud services",
+    "Document bugs, glitches, and inconsistencies in JIRA with step-by-step reproduction instructions and supporting media",
+    "Perform regression testing on new software builds",
+    "Assist in updating test libraries as product features evolve",
+    "Support the release process by validating final builds and assisting with app store metadata or internal distribution tasks",
+    "Capture device logs and monitor cloud API responses during testing",
+    "Participate in sprint meetings and product demos",
+    "Coordinate with the hardware team to test physical device triggers in conjunction with app notifications"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "No usable Tavily results returned for company research."
+    ]
+  }
+}

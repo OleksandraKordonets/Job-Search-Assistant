@@ -1,0 +1,57 @@
+{
+  "source_file": "QA Analyst.pdf",
+  "job_title": "QA Analyst",
+  "company_name": "Scotiabank",
+  "location": "Toronto, Ontario, Canada",
+  "remote_status": "not specified",
+  "required_skills": [
+    "Quality assurance",
+    "Test automation",
+    "Web application testing",
+    "API testing",
+    "Mobile app testing",
+    "Playwright",
+    "Appium",
+    "Selenium",
+    "Postman",
+    "Python",
+    "JavaScript",
+    "Java",
+    "SDLC",
+    "Agile methodologies",
+    "JIRA",
+    "Confluence",
+    "Accessibility testing",
+    "NVDA",
+    "JAWS",
+    "WCAG",
+    "AODA",
+    "CI/CD"
+  ],
+  "preferred_skills": [
+    "AI-powered testing tools",
+    "Cloud-based testing platforms"
+  ],
+  "experience_years": "3",
+  "seniority": null,
+  "education_requirements": "Bachelor’s degree in computer science, Engineering, or a related field",
+  "salary_range": null,
+  "responsibilities": [
+    "Collaborate with cross-functional teams to define test requirements and ensure coverage of business-critical scenarios",
+    "Analyze test results, debug failures, and work closely with developers to resolve issues",
+    "Maintain test documentation, including test plans, test cases, and automation scripts",
+    "Develop and maintain automated test suites using Playwright, Appium, or Selenium",
+    "Support integration of automated tests into CI/CD pipelines",
+    "Utilize AI tools to enhance test case generation, defect prediction, and visual validation",
+    "Conduct accessibility testing using tools such as NVDA, JAWS, and WCAG compliance checkers"
+  ],
+  "company_research": {
+    "industry": null,
+    "company_size": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "notes": [
+      "No usable Tavily results returned for company research."
+    ]
+  }
+}
